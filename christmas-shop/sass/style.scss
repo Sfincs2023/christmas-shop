@@ -5,6 +5,11 @@
 @import "base/reset";
 @import "base/typography";
 
+// Components
+@import "components/logo";
+
 // Layout
 @import "layout/wrapper";
+@import "layout/navigation";
+@import "layout/header";
 
