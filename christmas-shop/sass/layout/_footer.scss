@@ -1,0 +1,28 @@
+.footer {
+    padding: 60px 8px;
+    background-color: $static-white;
+}
+
+.social-container__links {
+    display: flex;
+    justify-content: center;
+    gap: 26px;
+    margin-top: 66px;
+}
+
+.social-link:hover {
+    & .social-icon {
+        filter: brightness(0) saturate(100%) invert(32%) sepia(87%) saturate(6396%) hue-rotate(356deg) brightness(100%) contrast(106%);
+    }
+}
+
+.social-container {
+    text-align: center;
+    & p {
+        text-align: center;
+        margin: 17px 0 12px;
+    }
+    & a:hover {
+        color: $primary;
+    }
+}

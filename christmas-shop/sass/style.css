@@ -81,8 +81,9 @@ h4 {
   font-family: Montserrat, sans-serif;
   font-size: 24px;
   font-weight: 600;
-  line-height: 152%;
-  letter-spacing: 16%;
+  line-height: 36.48px;
+  letter-spacing: 0.16em;
+  text-align: center;
   text-transform: uppercase;
 }
 
@@ -203,6 +204,31 @@ h4 {
   cursor: pointer;
 }
 .card:hover .card__content h3 {
+  color: #FF4646;
+}
+
+.contact-container {
+  display: flex;
+  flex-direction: column;
+  height: 204px;
+  align-items: center;
+  padding: 20px 0;
+  background-color: #ECF3F8;
+  border-radius: 20px;
+}
+.contact-container p {
+  margin: 6px 0;
+}
+.contact-container h3 {
+  margin: 6px;
+}
+.contact-container:hover {
+  cursor: pointer;
+}
+.contact-container:hover p {
+  color: #FF4646;
+}
+.contact-container:hover h3 {
   color: #FF4646;
 }
 
@@ -378,6 +404,12 @@ h4 {
   gap: 12px;
 }
 
+.layout-3-column {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
 .cta {
   padding: 60px 8px;
   background-image: url(../img/bg-forest.png), url(../img/bg-snow.png);
@@ -441,4 +473,31 @@ h4 {
   text-align: center;
   text-transform: uppercase;
   color: #FFFFFF;
+}
+
+.footer {
+  padding: 60px 8px;
+  background-color: #FFFFFF;
+}
+
+.social-container__links {
+  display: flex;
+  justify-content: center;
+  gap: 26px;
+  margin-top: 66px;
+}
+
+.social-link:hover .social-icon {
+  filter: brightness(0) saturate(100%) invert(32%) sepia(87%) saturate(6396%) hue-rotate(356deg) brightness(100%) contrast(106%);
+}
+
+.social-container {
+  text-align: center;
+}
+.social-container p {
+  text-align: center;
+  margin: 17px 0 12px;
+}
+.social-container a:hover {
+  color: #FF4646;
 }/*# sourceMappingURL=style.css.map */
