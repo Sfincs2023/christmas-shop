@@ -11,7 +11,6 @@ html {
 body {
   margin: 0;
   padding: 0;
-  background-color: #FFFFFF;
 }
 
 a {
@@ -34,8 +33,9 @@ h1 {
   font-family: Montserrat, sans-serif;
   font-size: 32px;
   font-weight: 600;
-  line-height: 150%;
-  letter-spacing: 18%;
+  line-height: 48px;
+  letter-spacing: 0.18em;
+  text-align: center;
   text-transform: uppercase;
 }
 
@@ -96,8 +96,9 @@ h4 {
   font-family: Allura, cursive;
   font-size: 24px;
   font-weight: 400;
-  line-height: 100%;
-  letter-spacing: 5%;
+  line-height: 24px;
+  letter-spacing: 0.05em;
+  text-align: center;
 }
 
 .slider__text {
@@ -114,6 +115,14 @@ h4 {
   height: 40px;
   padding: 8px 20px;
   gap: 8px;
+}
+
+.primary-button {
+  display: inline-block;
+  color: #FFFFFF;
+  background-color: #181C29;
+  padding: 20px 32px;
+  border-radius: 20px;
 }
 
 .wrapper {
@@ -139,8 +148,45 @@ h4 {
   background-color: rgba(255, 70, 70, 0.1019607843);
 }
 
+.header {
+  background-color: #FFFFFF;
+}
+
 .header__wrapper {
   display: flex;
   justify-content: space-between;
   padding: 12px 0;
+}
+
+.hero {
+  background-color: #FF4646;
+  background-image: url("../img/bg-ball.png"), url(../img/bg-snow.png);
+  background-size: cover;
+  background-position: center;
+  padding: 60px 8px;
+  border-radius: 20px 20px 0px 0px;
+}
+
+.hero__container {
+  margin: 0 auto;
+  max-width: 426px;
+  padding: 60px 0;
+  gap: 12px;
+  text-align: center;
+}
+.hero__container p {
+  margin: 0;
+  color: #FFFFFF;
+}
+.hero__container h1 {
+  margin: 12px 0;
+  color: #FFFFFF;
+}
+.hero__container .primary-button {
+  margin-bottom: 10px;
+  transition: color 0.3s ease, background-color 0.3s ease;
+}
+.hero__container .primary-button:hover {
+  color: #181C29;
+  background-color: #FFFFFF;
 }/*# sourceMappingURL=style.css.map */
