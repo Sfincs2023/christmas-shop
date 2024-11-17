@@ -6,3 +6,29 @@
     border-radius: 20px;
 }
 
+.slider__button {
+    width: 56px;
+    height: 56px;
+    border-radius: 20px;
+    background: none;
+}
+
+.inactive-button {
+    border: 1px solid $static-white-40;
+    background-image: url(../img/arrow-left-inactive.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.active-button {
+    border: 1px solid $static-white;
+    background-image: url(../img/arrow-right-active.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    &:hover {
+        cursor: pointer;
+        border: 1px solid $static-white;
+        background-color: $static-white;
+        background-image: url(../img/arrow-right-hover.svg);
+    }
+}

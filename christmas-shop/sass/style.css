@@ -29,6 +29,10 @@ li {
   cursor: pointer;
 }
 
+* {
+  transition: all 0.5s ease !important;
+}
+
 h1 {
   font-family: Montserrat, sans-serif;
   font-size: 32px;
@@ -104,7 +108,11 @@ h4 {
   font-family: Montserrat, sans-serif;
   font-size: 80px;
   font-weight: 600;
+  line-height: 97.52px;
+  letter-spacing: 0.02em;
+  text-align: center;
   text-transform: uppercase;
+  color: #FFFFFF;
 }
 
 .logo {
@@ -125,6 +133,33 @@ h4 {
   border-radius: 20px;
 }
 
+.slider__button {
+  width: 56px;
+  height: 56px;
+  border-radius: 20px;
+  background: none;
+}
+
+.inactive-button {
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background-image: url(../img/arrow-left-inactive.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.active-button {
+  border: 1px solid #FFFFFF;
+  background-image: url(../img/arrow-right-active.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.active-button:hover {
+  cursor: pointer;
+  border: 1px solid #FFFFFF;
+  background-color: #FFFFFF;
+  background-image: url(../img/arrow-right-hover.svg);
+}
+
 .wrapper {
   max-width: 1276px;
   margin: 0 auto;
@@ -142,7 +177,6 @@ h4 {
   padding: 12px 20px;
   border-radius: 12px;
   color: #181C29;
-  transition: color 0.3s ease, background-color 0.3s ease;
 }
 .nav__item:hover {
   color: #FF4646;
@@ -185,7 +219,6 @@ h4 {
 }
 .hero__container .primary-button {
   margin-bottom: 10px;
-  transition: color 0.3s ease, background-color 0.3s ease;
 }
 .hero__container .primary-button:hover {
   color: #181C29;
@@ -236,4 +269,45 @@ h4 {
   border-radius: 20px;
   background-image: url(../img/santa.png);
   background-position: center;
+}
+
+.slider {
+  padding: 60px 8px;
+  background-image: url(../img/bg-snow.png);
+  background-color: #FF4646;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.slider .wrapper .caption {
+  text-align: center;
+  margin: 0;
+  color: #FFFFFF;
+}
+.slider .wrapper h2 {
+  text-align: center;
+  color: #FFFFFF;
+  margin-top: 15px;
+}
+
+.slider__container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.slider_image {
+  width: 200px;
+  height: 200px;
+  border-radius: 20px;
+}
+
+.slider__button-container {
+  display: flex;
+  justify-content: end;
+  gap: 20px;
+}
+.slider__button-container .slider__button {
+  margin-top: 16px;
 }/*# sourceMappingURL=style.css.map */

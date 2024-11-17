@@ -23,7 +23,6 @@
     }
     & .primary-button {
         margin-bottom: 10px;
-        transition: color 0.3s ease, background-color 0.3s ease;
         &:hover {
             color: $dark;
             background-color: $static-white;
