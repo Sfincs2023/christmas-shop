@@ -500,4 +500,39 @@ h4 {
 }
 .social-container a:hover {
   color: #FF4646;
+}
+
+.main {
+  padding: 60px 5px;
+  background-image: url(../img/bg-garland.png);
+  background-color: #FF4646;
+  background-size: contain;
+  background-position: top;
+  background-repeat: no-repeat;
+  border-radius: 20px;
+}
+
+.main__text {
+  max-width: 426px;
+  margin: 0 auto;
+  color: #FFFFFF;
+}
+
+.card-options {
+  max-width: 474px;
+  margin: 20px auto;
+}
+
+.option {
+  padding: 12px 20px;
+  border-radius: 12px;
+  color: #FFFFFF;
+}
+.option:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.options__nav {
+  display: flex;
+  justify-content: space-between;
 }/*# sourceMappingURL=style.css.map */
