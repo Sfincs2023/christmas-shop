@@ -132,6 +132,10 @@ h4 {
   padding: 20px 32px;
   border-radius: 20px;
 }
+.primary-button:hover {
+  color: #181C29;
+  background-color: #FFFFFF;
+}
 
 .slider__button {
   width: 56px;
@@ -140,20 +144,20 @@ h4 {
   background: none;
 }
 
-.inactive-button {
+.slider_inactive-button {
   border: 1px solid rgba(255, 255, 255, 0.4);
   background-image: url(../img/arrow-left-inactive.svg);
   background-repeat: no-repeat;
   background-position: center;
 }
 
-.active-button {
+.slider__active-button {
   border: 1px solid #FFFFFF;
   background-image: url(../img/arrow-right-active.svg);
   background-repeat: no-repeat;
   background-position: center;
 }
-.active-button:hover {
+.slider__active-button:hover {
   cursor: pointer;
   border: 1px solid #FFFFFF;
   background-color: #FFFFFF;
@@ -261,10 +265,6 @@ h4 {
 }
 .hero__container .primary-button {
   margin-bottom: 10px;
-}
-.hero__container .primary-button:hover {
-  color: #181C29;
-  background-color: #FFFFFF;
 }
 
 .about {
@@ -376,4 +376,69 @@ h4 {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 12px;
+}
+
+.cta {
+  padding: 60px 8px;
+  background-image: url(../img/bg-forest.png), url(../img/bg-snow.png);
+  background-color: #FF4646;
+  background-size: cover;
+  background-position: center;
+  border-radius: 0 0 20px 20px;
+}
+
+.cta__container {
+  max-width: 426px;
+  height: 428px;
+  margin: 60px auto;
+  padding: 60px 0;
+  text-align: center;
+}
+.cta__container h2 {
+  margin-top: 0px;
+  color: #FFFFFF;
+}
+.cta__container .caption {
+  margin: 18px 0 8px;
+  color: #FFFFFF;
+}
+
+.timer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 344px;
+  height: 72px;
+  margin: 0 auto;
+  padding: 0 12px 0 15px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+}
+.timer .time-unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 80px;
+  height: 52px;
+}
+
+.timer__number {
+  font-family: Montserrat;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 34px;
+  letter-spacing: 0.16em;
+  text-align: center;
+  color: #FFFFFF;
+}
+
+.timer__text {
+  font-family: Montserrat;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 15.6px;
+  letter-spacing: 0.05em;
+  text-align: center;
+  text-transform: uppercase;
+  color: #FFFFFF;
 }/*# sourceMappingURL=style.css.map */

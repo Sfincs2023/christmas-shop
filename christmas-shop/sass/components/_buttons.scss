@@ -4,6 +4,10 @@
     background-color: $dark;
     padding: 20px 32px;
     border-radius: 20px;
+    &:hover {
+        color: $dark;
+        background-color: $static-white;
+    }
 }
 
 .slider__button {
@@ -13,14 +17,14 @@
     background: none;
 }
 
-.inactive-button {
+.slider_inactive-button {
     border: 1px solid $static-white-40;
     background-image: url(../img/arrow-left-inactive.svg);
     background-repeat: no-repeat;
     background-position: center;
 }
 
-.active-button {
+.slider__active-button {
     border: 1px solid $static-white;
     background-image: url(../img/arrow-right-active.svg);
     background-repeat: no-repeat;
