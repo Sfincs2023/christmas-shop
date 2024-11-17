@@ -1,0 +1,45 @@
+.about {
+    padding: 60px 8px;
+    background-image: url(../img/bg-snow.png);
+    background-color: $primary;
+    background-size: cover;
+    background-position: center;
+}
+
+.about__container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 100%;
+    align-items: center;
+    background-color: $static-white;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.about__content {
+    background-color: $static-white;
+    border-radius: 20px 0 0 20px;
+}
+
+.content-items {
+    max-width: 426px;
+    margin-left: 60px;
+    & .caption {
+        color: $primary;
+        margin-bottom: 20px;
+    }
+    & h2 {
+        color: $dark;
+    }
+    & .paragraph {
+        color: $dark;
+    }
+}
+
+.about__image-container {
+    max-width: 638px;
+    height: 528px;
+    border-radius: 20px;
+    background-image: url(../img/santa.png);
+    background-position: center;
+}

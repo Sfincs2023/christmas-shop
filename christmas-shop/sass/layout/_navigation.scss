@@ -9,6 +9,7 @@
 .nav__item {
     padding: 12px 20px;
     border-radius: 12px;
+    color: $dark;
     transition: color 0.3s ease, background-color 0.3s ease;
     &:hover {
         color: $primary;
