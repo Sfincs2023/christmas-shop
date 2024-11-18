@@ -32,3 +32,9 @@
     display: flex;
     justify-content: space-between;
 }
+
+.option_non-interactive {
+    background-color: $static-white-20;
+    pointer-events: none;
+    cursor: default;
+}

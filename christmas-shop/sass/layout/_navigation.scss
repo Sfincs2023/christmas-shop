@@ -15,3 +15,10 @@
         background-color: $primary-10;
     }
 }
+
+.nav__non-interactive {
+    color: $primary;
+    background-color: $primary-10;
+    pointer-events: none;
+    cursor: default;
+}

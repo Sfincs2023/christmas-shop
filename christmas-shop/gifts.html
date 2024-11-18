@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Home</title>
+  <title>Gifts</title>
   <link rel="icon" href="./img/favicon.png" type="image/png" sizes="32x32">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,10 +22,18 @@
     </div>
     <nav class="header__nav">
       <ul class="nav">
-        <li class="nav__item action-small">gifts</li> 
-        <li class="nav__item action-small">about</li> 
-        <li class="nav__item action-small">best</li> 
-        <li class="nav__item action-small">contacts</li> 
+        <li class="nav__item nav__non-interactive">
+          <a href="#"class="action-small">gifts</a>
+        </li>
+        <li class="nav__item">
+          <a href="./index.html#about" class="action-small">about</a> 
+        </li>
+        <li class="nav__item">
+          <a href="./index.html#best" class="action-small">best</a>   
+        </li>
+        <li class="nav__item">
+          <a href="#contacts" class="action-small">contacts</a>
+        </li>
       </ul>
     </nav>
   </div>
@@ -36,7 +44,7 @@
     <h1 class="main__text">Achieve health, harmony, and inner strength</h1>
     <div class="card-options">
       <ul class="options__nav">
-        <li class="option action-small">All</li>
+        <li class="option action-small option_non-interactive">All</li>
         <li class="option action-small">For work</li>
         <li class="option action-small">For health</li>
         <li class="option action-small">For harmony</li>
@@ -155,48 +163,48 @@
   </div>  
 </main>
 <!-- Footer -->
-<footer class="footer">
+<footer class="footer" id="contacts">
   <div class="wrapper">
     <div class="layout-3-column">
-      <div class="contact-container">
+      <a href="tel:+375291112233" class="contact-container">
         <div class="contact-container__image">
           <img src="./img/santa-claus.svg" alt="santa-claus">
         </div>
         <p class="action-large">+375 (29) 111-22-33</p>
         <h3>Call Us</h3>
-      </div>
-      <div class="contact-container">
+      </a>
+      <a href="https://www.google.com/maps/@40.7461498,-74.0819735,10.02z?entry=ttu&g_ep=EgoyMDI0MTExMy4xIKXMDSoASAFQAw%3D%3D" target="_blank" class="contact-container">
         <div class="contact-container__image">
           <img src="./img/christmas-tree.svg" alt="christmas-trees">
         </div>
         <p class="action-large">Magic forest</p>
-        <h3>meet us</h3>
-      </div>
-      <div class="contact-container">
+        <h3>Meet Us</h3>
+      </a>
+      <a href="mailto:gifts@magic.com" class="contact-container">
         <div class="contact-container__image">
           <img src="./img/snake.svg" alt="snake">
         </div>
         <p class="action-large">gifts@magic.com</p>
-        <h3>write us</h3>
-      </div>
+        <h3>Write Us</h3>
+      </a>
     </div>
     <div class="social-container">
       <div class="social-container__links">
-        <a href="#" target="_blank" class="social-link">
+        <a href="#!" class="social-link">
           <img src="./img/telegram.svg" alt="telegram" class="social-icon" />
         </a>
-        <a href="#" target="_blank" class="social-link">
+        <a href="#!" class="social-link">
           <img src="./img/facebook.svg" alt="facebook" class="social-icon" />
         </a>
-        <a href="#" target="_blank" class="social-link">
+        <a href="#!" class="social-link">
           <img src="./img/instagram.svg" alt="instagram" class="social-icon" />
         </a>
-        <a href="#" target="_blank" class="social-link">
+        <a href="#!" class="social-link">
           <img src="./img/X.svg" alt="X" class="social-icon" />
         </a>
       </div>
       <p class="paragraph">© Copyright 2025, All Rights Reserved</p>
-      <a href="#" class="caption">Made in Rolling Scopes School</a>
+      <a href="https://rs.school" target="_blank" class="caption">Made in Rolling Scopes School</a>
     </div>
   </div>
  </footer>
