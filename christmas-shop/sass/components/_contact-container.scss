@@ -1,0 +1,24 @@
+.contact-container{
+    display: flex;
+    flex-direction: column;
+    height: 204px;
+    align-items: center;
+    padding: 20px 0;
+    background-color: $content-background;
+    border-radius: 20px;
+    & p {
+        margin: 6px 0;
+    }
+    & h3 {
+        margin: 6px;
+    }
+    &:hover {
+        cursor: pointer;
+            & p {
+                color: $primary;
+            }
+            & h3 {
+                color: $primary;
+            }
+    }
+}

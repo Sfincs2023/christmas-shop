@@ -1,0 +1,20 @@
+.best-gifts {
+    padding: 60px 8px;
+    background-image: url(../img/bg-snow.png);
+    background-color: $primary;
+    background-size: cover;
+    background-position: center;
+    & .wrapper {
+        & p {
+            text-align: center;
+            margin: 0;
+            color: $static-white;
+        }
+        & h2 {
+            text-align: center;
+            margin-top: 12px;
+            color: $static-white;
+        }
+    }
+}
+

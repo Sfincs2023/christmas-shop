@@ -1,0 +1,19 @@
+{
+  "name": "sfincs2023-jsfe2024q4",
+  "version": "1.0.0",
+  "description": "'christmas-shop project'",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rolling-scopes-school/sfincs2023-JSFE2024Q4.git"
+  },
+  "author": "Sfincs",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rolling-scopes-school/sfincs2023-JSFE2024Q4/issues"
+  },
+  "homepage": "https://github.com/rolling-scopes-school/sfincs2023-JSFE2024Q4#readme"
+}

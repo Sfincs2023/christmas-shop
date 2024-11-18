@@ -1,0 +1,24 @@
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 40px;
+    gap: 9px;
+}
+
+.nav__item {
+    padding: 12px 20px;
+    border-radius: 12px;
+    color: $dark;
+    &:hover {
+        color: $primary;
+        background-color: $primary-10;
+    }
+}
+
+.nav__non-interactive {
+    color: $primary;
+    background-color: $primary-10;
+    pointer-events: none;
+    cursor: default;
+}
