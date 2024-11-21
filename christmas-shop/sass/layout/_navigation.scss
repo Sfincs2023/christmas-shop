@@ -7,12 +7,15 @@
 }
 
 .nav__item {
-    padding: 12px 20px;
     border-radius: 12px;
     color: $dark;
     &:hover {
         color: $primary;
         background-color: $primary-10;
+    }
+    & a {
+        display: block;
+        padding: 12px 20px;
     }
 }
 

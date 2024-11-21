@@ -1,13 +1,18 @@
 .footer {
     padding: 60px 8px;
-    background-color: $static-white;
 }
 
 .social-container__links {
     display: flex;
     justify-content: center;
-    gap: 26px;
-    margin-top: 66px;
+    height: 40px;
+    gap: 12px;
+    //padding: 8px 0;
+    // margin-top: 66px;
+}
+
+.social-link {
+    padding: 8px;
 }
 
 .social-link:hover {
@@ -17,10 +22,11 @@
 }
 
 .social-container {
+    margin-top: 60px;
     text-align: center;
     & p {
         text-align: center;
-        margin: 17px 0 12px;
+        margin: 12px 0;
     }
     & a:hover {
         color: $primary;

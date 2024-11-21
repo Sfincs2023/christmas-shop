@@ -10,8 +10,14 @@ html {
 }
 
 body {
-    margin: 0;
-    padding: 0;
+  margin: 0;
+  padding: 0;
+  background-color: $static-white;
+}
+
+.main-wrapper {
+  max-width: 1440px;
+  margin: 0 auto;
 }
 
 a {
