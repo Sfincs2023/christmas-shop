@@ -7,10 +7,10 @@
     background-color: $content-background;
     border-radius: 20px;
     & p {
-        margin: 6px 0;
+        margin: 12px 0;
     }
     & h3 {
-        margin: 6px;
+        margin: 0;
     }
     &:hover {
         cursor: pointer;
@@ -21,4 +21,9 @@
                 color: $primary;
             }
     }
+}
+
+.contact-container__image {
+    width: 80px;
+    height: 80px;
 }
