@@ -133,12 +133,6 @@ h4 {
   gap: 8px;
 }
 
-@media screen and (max-width: 1023px) {
-  .header__logo * {
-    cursor: default;
-  }
-}
-
 .primary-button {
   display: inline-block;
   color: #FFFFFF;
@@ -149,6 +143,12 @@ h4 {
 .primary-button:hover {
   color: #181C29;
   background-color: #FFFFFF;
+}
+@media only screen and (max-width: 1023px) {
+  .primary-button:hover {
+    color: #FFFFFF;
+    background-color: #181C29;
+  }
 }
 
 .slider__button {
@@ -305,10 +305,7 @@ h4 {
   display: block;
   padding: 12px 20px;
 }
-@media screen and (max-width: 1023px) {
-  .nav__item * {
-    cursor: default;
-  }
+@media only screen and (max-width: 1023px) {
   .nav__item:hover {
     color: #181C29;
     background-color: transparent;
