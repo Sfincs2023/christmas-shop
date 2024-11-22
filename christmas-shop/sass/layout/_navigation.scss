@@ -4,6 +4,9 @@
     justify-content: space-between;
     height: 40px;
     gap: 9px;
+    @media screen and (max-width: 768px) {
+        display: none;
+    }
 }
 
 .nav__item {

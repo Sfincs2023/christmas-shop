@@ -133,6 +133,12 @@ h4 {
   gap: 8px;
 }
 
+@media screen and (max-width: 1023px) {
+  .header__logo * {
+    cursor: default;
+  }
+}
+
 .primary-button {
   display: inline-block;
   color: #FFFFFF;
@@ -247,6 +253,28 @@ h4 {
   height: 80px;
 }
 
+.hamburger {
+  display: none;
+}
+@media screen and (max-width: 768px) {
+  .hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    width: 40px;
+    height: 40px;
+    background: none;
+    border: none;
+  }
+  .hamburger .line {
+    width: 20px;
+    border: 1px solid #181C29;
+    border-radius: 20px;
+  }
+}
+
 .wrapper {
   max-width: 1276px;
   margin: 0 auto;
@@ -258,6 +286,11 @@ h4 {
   justify-content: space-between;
   height: 40px;
   gap: 9px;
+}
+@media screen and (max-width: 768px) {
+  .nav {
+    display: none;
+  }
 }
 
 .nav__item {
@@ -280,9 +313,14 @@ h4 {
   cursor: default;
 }
 
+.header {
+  padding: 0 8px;
+}
+
 .header__wrapper {
   display: flex;
   justify-content: space-between;
+  align-items: center;
   padding: 12px 0;
 }
 
