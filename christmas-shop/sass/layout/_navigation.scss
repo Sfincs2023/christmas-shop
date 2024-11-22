@@ -20,6 +20,15 @@
         display: block;
         padding: 12px 20px;
     }
+    @media screen and (max-width: 1023px) {
+        * {
+            cursor: default;
+        }
+        &:hover {
+            color: $dark;
+            background-color: transparent;
+        }
+    }
 }
 
 .nav__non-interactive {
