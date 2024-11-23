@@ -144,10 +144,10 @@ h4 {
   color: #181C29;
   background-color: #FFFFFF;
 }
-@media only screen and (max-width: 768px) {
-  .primary-button:hover {
-    color: #FFFFFF;
-    background-color: #181C29;
+@media (hover: none) and (pointer: coarse) {
+  .primary-button:active {
+    color: #181C29;
+    background-color: #FFFFFF;
   }
 }
 
@@ -177,13 +177,8 @@ h4 {
   background-color: #FFFFFF;
   background-image: url(../img/arrow-right-hover.svg);
 }
-@media only screen and (max-width: 768px) {
+@media (hover: none) {
   .slider__active-button:hover {
-    border: 1px solid #FFFFFF;
-    background-color: transparent;
-    background-image: url(../img/arrow-right-active.svg);
-  }
-  .slider__active-button:active {
     border: 1px solid #FFFFFF;
     background-color: transparent;
     background-image: url(../img/arrow-right-active.svg);
@@ -226,6 +221,7 @@ h4 {
 }
 .card .card__content h3 {
   margin: 0;
+  color: #181C29;
   padding: 9px 20px 0;
 }
 .card:hover {
@@ -233,6 +229,14 @@ h4 {
 }
 .card:hover .card__content h3 {
   color: #FF4646;
+}
+@media (hover: none) {
+  .card:hover {
+    cursor: pointer;
+  }
+  .card:hover .card__content h3 {
+    color: #181C29;
+  }
 }
 
 .contact-container {
@@ -460,6 +464,7 @@ h4 {
   justify-content: end;
   gap: 20px;
 }
+
 .best-gifts {
   padding: 60px 8px;
   background-image: url(../img/bg-snow.png);
@@ -480,8 +485,24 @@ h4 {
 
 .layout-4-column {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, 310px);
   gap: 12px;
+}
+@media only screen and (max-width: 1299px) {
+  .layout-4-column {
+    display: grid;
+    grid-template-columns: repeat(2, 310px);
+    justify-content: center;
+    gap: 12px;
+  }
+}
+@media only screen and (max-width: 647px) {
+  .layout-4-column {
+    display: grid;
+    grid-template-columns: repeat(1, 310px);
+    justify-content: center;
+    gap: 12px;
+  }
 }
 
 .layout-3-column {

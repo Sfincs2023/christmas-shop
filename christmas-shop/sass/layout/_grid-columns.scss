@@ -1,7 +1,19 @@
 .layout-4-column {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, 310px);
     gap: 12px;
+    @media only screen and (max-width: 1299px) {
+        display: grid;
+        grid-template-columns: repeat(2, 310px);
+        justify-content: center;
+        gap: 12px;
+    }
+    @media only screen and (max-width: 647px) {
+        display: grid;
+        grid-template-columns: repeat(1, 310px);
+        justify-content: center;
+        gap: 12px;
+    }
 }
 
 .layout-3-column {
