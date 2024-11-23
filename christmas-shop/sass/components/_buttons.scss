@@ -8,8 +8,8 @@
         color: $dark;
         background-color: $static-white;
     }
-    @media (hover: none) and (pointer: coarse) {
-        &:active {
+    @media (hover: none) {
+        &:hover {
             color: $dark;
             background-color: $static-white;
         }

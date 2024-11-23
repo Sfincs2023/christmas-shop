@@ -144,8 +144,8 @@ h4 {
   color: #181C29;
   background-color: #FFFFFF;
 }
-@media (hover: none) and (pointer: coarse) {
-  .primary-button:active {
+@media (hover: none) {
+  .primary-button:hover {
     color: #181C29;
     background-color: #FFFFFF;
   }
@@ -250,9 +250,11 @@ h4 {
 }
 .contact-container p {
   margin: 12px 0;
+  color: #181C29;
 }
 .contact-container h3 {
   margin: 0;
+  color: #181C29;
 }
 .contact-container:hover {
   cursor: pointer;
@@ -262,6 +264,17 @@ h4 {
 }
 .contact-container:hover h3 {
   color: #FF4646;
+}
+@media (hover: none) {
+  .contact-container:hover {
+    cursor: pointer;
+  }
+  .contact-container:hover p {
+    color: #181C29;
+  }
+  .contact-container:hover h3 {
+    color: #181C29;
+  }
 }
 
 .contact-container__image {
@@ -510,6 +523,12 @@ h4 {
   grid-template-columns: repeat(3, 1fr);
   gap: 12px;
 }
+@media only screen and (max-width: 1060px) {
+  .layout-3-column {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}
 
 .cta {
   padding: 60px 8px;
@@ -522,7 +541,7 @@ h4 {
 
 .cta__container {
   max-width: 426px;
-  height: 428px;
+  min-height: 428px;
   margin: 60px auto;
   padding: 60px 0;
   text-align: center;
@@ -590,9 +609,16 @@ h4 {
 .social-link {
   padding: 8px;
 }
-
+.social-link .social-icon {
+  filter: brightness(0) saturate(100%) invert(10%) sepia(6%) saturate(3164%) hue-rotate(218deg) brightness(95%) contrast(90%);
+}
 .social-link:hover .social-icon {
   filter: brightness(0) saturate(100%) invert(32%) sepia(87%) saturate(6396%) hue-rotate(356deg) brightness(100%) contrast(106%);
+}
+@media (hover: none) {
+  .social-link:hover .social-icon {
+    filter: brightness(0) saturate(100%) invert(10%) sepia(6%) saturate(3164%) hue-rotate(218deg) brightness(95%) contrast(90%);
+  }
 }
 
 .social-container {
@@ -602,9 +628,18 @@ h4 {
 .social-container p {
   text-align: center;
   margin: 12px 0;
+  color: #181C29;
+}
+.social-container a {
+  color: #181C29;
 }
 .social-container a:hover {
   color: #FF4646;
+}
+@media (hover: none) {
+  .social-container a:hover {
+    color: #181C29;
+  }
 }
 
 .main {
