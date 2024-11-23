@@ -659,7 +659,6 @@ h4 {
 }
 
 .card-options {
-  max-width: 474px;
   margin: 20px auto;
 }
 
@@ -671,10 +670,26 @@ h4 {
 .option:hover {
   background-color: rgba(255, 255, 255, 0.2);
 }
+@media only screen and (max-width: 483px) {
+  .option {
+    padding: 12px 8px;
+  }
+}
+@media (hover: none) {
+  .option:hover {
+    background-color: transparent;
+  }
+}
 
 .options__nav {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
+  gap: 8px;
+}
+@media only screen and (max-width: 483px) {
+  .options__nav {
+    gap: 0;
+  }
 }
 
 .option_non-interactive {
