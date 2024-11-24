@@ -20,6 +20,12 @@
         display: block;
         padding: 12px 20px;
     }
+    @media (hover: none) {
+        &:hover {
+            color: $dark;
+            background-color: transparent;
+        }
+    }
 }
 
 .nav__non-interactive {

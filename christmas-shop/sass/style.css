@@ -334,6 +334,12 @@ h4 {
   display: block;
   padding: 12px 20px;
 }
+@media (hover: none) {
+  .nav__item:hover {
+    color: #181C29;
+    background-color: transparent;
+  }
+}
 
 .nav__non-interactive {
   color: #FF4646;
