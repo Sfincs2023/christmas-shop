@@ -14,26 +14,33 @@
     background-color: $static-white;
     border-radius: 20px;
     overflow: hidden;
-}
-
-.about__content {
-    background-color: $static-white;
-    border-radius: 20px 0 0 20px;
-}
-
-.content-items {
-    max-width: 426px;
-    margin-left: 60px;
-    & .caption {
-        color: $primary;
-        margin: 18px 0 0;
+    & .about__content {
+        background-color: $static-white;
+        border-radius: 20px 0 0 20px;
+        & .content-items {
+            max-width: 426px;
+            margin: 0 60px;
+            & .caption {
+                color: $primary;
+                margin: 18px 0 0;
+            }
+            & h2 {
+                color: $dark;
+                margin: 20px 0;
+            }
+            & .paragraph {
+                color: $dark;
+            }
+            @media only screen and (max-width: 640px) {
+                margin: 60px 20px;
+            }
+        }
+    
     }
-    & h2 {
-        color: $dark;
-        margin: 20px 0;
-    }
-    & .paragraph {
-        color: $dark;
+    @media only screen and (max-width: 640px) {
+        display: grid;
+        grid-template-columns: 1fr;
+        height: 100%;
     }
 }
 

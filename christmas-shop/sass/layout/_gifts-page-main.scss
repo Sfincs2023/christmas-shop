@@ -15,7 +15,6 @@
 }
 
 .card-options {
-    max-width: 474px;
     margin: 20px auto;
 }
 
@@ -26,11 +25,23 @@
     &:hover {
         background-color: $static-white-20;
     }
+    @media only screen and (max-width: 483px) {
+        padding: 12px 8px;
+    }
+    @media (hover: none) {
+        &:hover {
+            background-color: transparent;
+        }
+    }
 }
 
 .options__nav {
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
+    gap:8px;
+    @media only screen and (max-width: 483px) {
+        gap: 0;
+    }
 }
 
 .option_non-interactive {

@@ -7,17 +7,25 @@
     justify-content: center;
     height: 40px;
     gap: 12px;
-    //padding: 8px 0;
-    // margin-top: 66px;
 }
 
 .social-link {
     padding: 8px;
-}
-
-.social-link:hover {
     & .social-icon {
-        filter: brightness(0) saturate(100%) invert(32%) sepia(87%) saturate(6396%) hue-rotate(356deg) brightness(100%) contrast(106%);
+        filter: brightness(0) saturate(100%) invert(10%) sepia(6%) saturate(3164%) hue-rotate(218deg) brightness(95%) contrast(90%);
+
+    }
+    &:hover {
+        & .social-icon {
+            filter: brightness(0) saturate(100%) invert(32%) sepia(87%) saturate(6396%) hue-rotate(356deg) brightness(100%) contrast(106%);
+        }
+    }
+    @media (hover: none) {
+        &:hover {
+            & .social-icon {
+                filter: brightness(0) saturate(100%) invert(10%) sepia(6%) saturate(3164%) hue-rotate(218deg) brightness(95%) contrast(90%);
+            }
+        }
     }
 }
 
@@ -27,8 +35,17 @@
     & p {
         text-align: center;
         margin: 12px 0;
+        color: $dark;
+    }
+    & a {
+        color: $dark;   
     }
     & a:hover {
         color: $primary;
+    }
+    @media (hover: none) {
+        & a:hover {
+            color: $dark;
+        }
     }
 }

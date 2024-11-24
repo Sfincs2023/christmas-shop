@@ -1,0 +1,19 @@
+.hamburger {
+    display: none;
+    @media screen and (max-width: 768px) {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        width: 40px;
+        height: 40px;
+        background: none;
+        border: none;
+        & .line {
+            width: 20px;
+            border: 1px solid $dark;
+            border-radius: 20px; 
+        }
+    }
+}

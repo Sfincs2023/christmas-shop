@@ -4,6 +4,9 @@
     justify-content: space-between;
     height: 40px;
     gap: 9px;
+    @media screen and (max-width: 768px) {
+        display: none;
+    }
 }
 
 .nav__item {
@@ -16,6 +19,12 @@
     & a {
         display: block;
         padding: 12px 20px;
+    }
+    @media (hover: none) {
+        &:hover {
+            color: $dark;
+            background-color: transparent;
+        }
     }
 }
 
