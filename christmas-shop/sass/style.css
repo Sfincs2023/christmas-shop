@@ -40,6 +40,10 @@ li {
   transition: all 0.5s ease !important;
 }
 
+.no-scroll {
+  overflow: hidden;
+}
+
 h1 {
   font-family: Montserrat, sans-serif;
   font-size: 32px;
@@ -302,6 +306,12 @@ h4 {
     border: 1px solid #181C29;
     border-radius: 20px;
   }
+  .hamburger.cross .line:nth-child(1) {
+    transform: rotate(45deg) translateY(4px) translateX(3px);
+  }
+  .hamburger.cross .line:nth-child(2) {
+    transform: rotate(-45deg) translateY(-4px) translateX(3px);
+  }
 }
 
 .wrapper {
@@ -346,6 +356,29 @@ h4 {
   background-color: rgba(255, 70, 70, 0.1019607843);
   pointer-events: none;
   cursor: default;
+}
+
+.modal-menu {
+  display: block;
+  position: fixed;
+  top: 64px;
+  right: -100%;
+  width: 100%;
+  height: calc(100vh - 64px);
+  background-color: #FFFFFF;
+  z-index: 1000;
+}
+.modal-menu.show {
+  transform: translateX(-100%);
+}
+
+.nav-modal {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
 }
 
 .header {

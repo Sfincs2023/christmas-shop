@@ -13,7 +13,14 @@
         & .line {
             width: 20px;
             border: 1px solid $dark;
-            border-radius: 20px; 
+            border-radius: 20px;
+        }
+        &.cross .line:nth-child(1) {
+            transform: rotate(45deg) translateY(4px) translateX(3px);
+        }
+
+        &.cross .line:nth-child(2) {
+            transform: rotate(-45deg) translateY(-4px) translateX(3px);
         }
     }
 }
