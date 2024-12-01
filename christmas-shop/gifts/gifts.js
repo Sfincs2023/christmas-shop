@@ -61,3 +61,28 @@ cardsOptionItem.forEach(button => {
         });
     });
 });
+
+
+// Scrolling up button
+const sliderUpButton = document.querySelector('.slider-up__button');
+
+const scrollPageUpButton = () => {
+    const isMobile = window.innerWidth <= 768;
+
+    if (isMobile && window.scrollY > 300) {
+        sliderUpButton.classList.add('slider-up__button--visible');
+    } else {
+        sliderUpButton.classList.remove('slider-up__button--visible');
+    }
+};
+
+window.addEventListener('scroll', scrollPageUpButton);
+window.addEventListener('resize', scrollPageUpButton);
+
+sliderUpButton.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+scrollPageUpButton();
+
+

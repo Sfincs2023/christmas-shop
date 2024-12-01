@@ -219,6 +219,29 @@ h4 {
   }
 }
 
+.slider-up__button {
+  display: block;
+  opacity: 0;
+  visibility: hidden;
+  width: 56px;
+  height: 56px;
+  border-radius: 100px;
+  background: #FFFFFF;
+  border: 1px solid #FF4646;
+  background-image: url(../img/arrow-up.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  cursor: pointer;
+  position: fixed;
+  bottom: 8px;
+  right: 8px;
+}
+
+.slider-up__button--visible {
+  opacity: 1;
+  visibility: visible;
+}
+
 .card {
   display: flex;
   flex-direction: column;
