@@ -143,3 +143,26 @@ setInterval(timeTillNewYear, 1000);
 timeTillNewYear();
 
 
+// Random 4 cards in best-gifts section
+function showFourRandomCards() {
+    const christmasCardsContainer = document.querySelector('.home-page');
+    const cards = christmasCardsContainer.querySelectorAll('.card');
+  
+    const cardsArray = Array.from(cards);
+
+    cards.forEach(card => card.style.display = 'none');
+  
+    const selectedCards = [];
+    while (selectedCards.length < 4) {
+        const randomIndexNumber = Math.floor(Math.random() * cardsArray.length);
+        const randomCard = cardsArray[randomIndexNumber];
+      
+        if (!selectedCards.includes(randomCard)) {
+            selectedCards.push(randomCard);
+        }
+    }
+  
+        selectedCards.forEach(card => card.style.display = 'block');
+}
+
+showFourRandomCards();
