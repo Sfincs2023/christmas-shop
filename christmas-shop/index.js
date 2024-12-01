@@ -45,7 +45,7 @@ let totalWidthSmall = hiddenSliderSmall + screenWidth;
 let slideShiftLarge = Math.floor((totalWidthLarge - screenWidth) / 3);
 let slideShiftSmall = Math.floor((totalWidthSmall - screenWidth) / 6);
 
-const slideShiftInaccuracy = 3;
+const slideShiftInaccuracy = 5;
 
 let currentOffset = 0;
 
@@ -74,6 +74,7 @@ const updateSliderPosition = () => {
                 nextButton.classList.remove('slider__active-button');
             } else {
                 nextButton.classList.add('slider__active-button');
+                nextButton.classList.remove('slider_inactive-button');
             }
         }
 };
