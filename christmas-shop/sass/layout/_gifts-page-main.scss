@@ -22,16 +22,12 @@
     padding: 12px 20px;
     border-radius: 12px;
     color: $static-white;
+    background-color: transparent;
     &:hover {
         background-color: $static-white-20;
     }
     @media only screen and (max-width: 483px) {
         padding: 12px 8px;
-    }
-    @media (hover: none) {
-        &:hover {
-            background-color: transparent;
-        }
     }
 }
 

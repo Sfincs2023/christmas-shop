@@ -1,6 +1,7 @@
 html {
   box-sizing: border-box;
   scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
 }
 
 *,
@@ -243,13 +244,13 @@ h4 {
   margin: 0;
   padding: 20px 20px 0;
 }
-.card .card__content .work-color {
+.card .card__content .for-work-color {
   color: #4361FF;
 }
-.card .card__content .health-color {
+.card .card__content .for-health-color {
   color: #06A44F;
 }
-.card .card__content .harmony-color {
+.card .card__content .for-harmony-color {
   color: #FF43F7;
 }
 .card .card__content h3 {
@@ -739,6 +740,7 @@ h4 {
   padding: 12px 20px;
   border-radius: 12px;
   color: #FFFFFF;
+  background-color: transparent;
 }
 .option:hover {
   background-color: rgba(255, 255, 255, 0.2);
@@ -746,11 +748,6 @@ h4 {
 @media only screen and (max-width: 483px) {
   .option {
     padding: 12px 8px;
-  }
-}
-@media (hover: none) {
-  .option:hover {
-    background-color: transparent;
   }
 }
 
