@@ -118,3 +118,28 @@ prevButton.addEventListener('click', moveLeft);
 updateSliderPosition();
 
 
+// Timer
+function timeTillNewYear() {
+    const timeNow = new Date();
+    const happyNewYear = new Date(Date.UTC(timeNow.getUTCFullYear() + 1, 0, 1));
+    const diff = happyNewYear - timeNow;
+
+    if (diff <= 0) {
+        happyNewYear.setUTCFullYear(happyNewYear.getUTCFullYear() + 1);
+      }
+  
+    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+    const minutes = Math.floor((diff / (1000 * 60)) % 60);
+    const seconds = Math.floor((diff / 1000) % 60);
+  
+    document.getElementById('days').textContent = days;
+    document.getElementById('hours').textContent = hours;
+    document.getElementById('minutes').textContent = minutes;
+    document.getElementById('seconds').textContent = seconds; 
+}
+  
+setInterval(timeTillNewYear, 1000);
+timeTillNewYear();
+
+
