@@ -162,27 +162,56 @@ h4 {
   background: none;
 }
 
-.slider_inactive-button {
+.slider_inactive-button.left {
   border: 1px solid rgba(255, 255, 255, 0.4);
   background-image: url(../img/arrow-left-inactive.svg);
   background-repeat: no-repeat;
   background-position: center;
+  pointer-events: none;
 }
 
-.slider__active-button {
+.slider__active-button.left {
+  border: 1px solid #FFFFFF;
+  background-image: url(../img/arrow-left-active.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.slider__active-button.left:hover {
+  cursor: pointer;
+  border: 1px solid #FFFFFF;
+  background-color: #FFFFFF;
+  background-image: url(../img/arrow-left-hover.svg);
+}
+@media (hover: none) {
+  .slider__active-button.left:hover {
+    border: 1px solid #FFFFFF;
+    background-color: transparent;
+    background-image: url(../img/arrow-left-active.svg);
+  }
+}
+
+.slider_inactive-button.right {
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background-image: url(../img/arrow-right-inactive.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  pointer-events: none;
+}
+
+.slider__active-button.right {
   border: 1px solid #FFFFFF;
   background-image: url(../img/arrow-right-active.svg);
   background-repeat: no-repeat;
   background-position: center;
 }
-.slider__active-button:hover {
+.slider__active-button.right:hover {
   cursor: pointer;
   border: 1px solid #FFFFFF;
   background-color: #FFFFFF;
   background-image: url(../img/arrow-right-hover.svg);
 }
 @media (hover: none) {
-  .slider__active-button:hover {
+  .slider__active-button.right:hover {
     border: 1px solid #FFFFFF;
     background-color: transparent;
     background-image: url(../img/arrow-right-active.svg);
@@ -478,12 +507,17 @@ h4 {
 }
 
 .slider {
-  padding: 60px 8px;
+  padding: 60px 82px;
   background-image: url(../img/bg-snow.png);
   background-color: #FF4646;
   background-size: cover;
   background-position: center;
   overflow: hidden;
+}
+@media only screen and (max-width: 768px) {
+  .slider {
+    padding: 60px 8px;
+  }
 }
 
 .slider .wrapper .caption {

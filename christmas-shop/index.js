@@ -1,3 +1,4 @@
+// Hamburger navigation
 const btnHamburger = document.querySelector('.hamburger');
 const navMenu = document.querySelector('.modal-menu');
 const navItem = document.querySelectorAll('.nav__item');
@@ -27,3 +28,93 @@ window.addEventListener('resize', () => {
         closeMenu();
     }
 });
+
+
+// Slider
+const sliderContainer = document.querySelector('.slider__container');
+const prevButton = document.querySelector('.left');
+const nextButton = document.querySelector('.right');
+
+let screenWidth = window.innerWidth;
+let hiddenSliderLarge = (1440 + 717 - screenWidth);
+let hiddenSliderSmall = (1440 + 582 - screenWidth);
+
+let totalWidthLarge = hiddenSliderLarge + screenWidth;
+let totalWidthSmall = hiddenSliderSmall + screenWidth;
+
+let slideShiftLarge = Math.floor((totalWidthLarge - screenWidth) / 3);
+let slideShiftSmall = Math.floor((totalWidthSmall - screenWidth) / 6);
+
+const slideShiftInaccuracy = 3;
+
+let currentOffset = 0;
+
+const updateSliderPosition = () => {
+    sliderContainer.style.transform = `translateX(-${currentOffset}px)`;
+    
+    if (currentOffset < 1) {
+        prevButton.classList.add('slider_inactive-button');
+        prevButton.classList.remove('slider__active-button');
+    } else {
+        prevButton.classList.add('slider__active-button');
+        prevButton.classList.remove('slider_inactive-button');
+    }
+
+    if (screenWidth > 768) {
+        if (currentOffset + slideShiftInaccuracy >= totalWidthLarge - screenWidth) {
+            nextButton.classList.add('slider_inactive-button');
+            nextButton.classList.remove('slider__active-button');
+        } else {
+            nextButton.classList.add('slider__active-button');
+            nextButton.classList.remove('slider_inactive-button');
+        }
+        } else {
+            if (currentOffset + slideShiftInaccuracy >= totalWidthSmall - screenWidth) {
+                nextButton.classList.add('slider_inactive-button');
+                nextButton.classList.remove('slider__active-button');
+            } else {
+                nextButton.classList.add('slider__active-button');
+            }
+        }
+};
+
+const moveRight = () => {
+    if (currentOffset + slideShiftInaccuracy < totalWidthLarge - screenWidth && screenWidth > 768) {  
+        currentOffset += slideShiftLarge;
+    } else {
+        currentOffset += slideShiftSmall;
+    }
+    updateSliderPosition();
+}
+
+
+const moveLeft = () => {
+    if (currentOffset > 0 && screenWidth > 768) {
+        currentOffset -= slideShiftLarge;
+    } else {
+        currentOffset -= slideShiftSmall;
+    }
+    updateSliderPosition();
+};
+
+window.addEventListener('resize', () => {
+    screenWidth = window.innerWidth;
+    hiddenSliderLarge = (1440 + 717 - screenWidth);
+    hiddenSliderSmall = (1440 + 582 - screenWidth);
+
+    totalWidthLarge = hiddenSliderLarge + screenWidth;
+    totalWidthSmall = hiddenSliderSmall + screenWidth;
+
+    slideShiftLarge = Math.floor((totalWidthLarge - screenWidth) / 3);
+    slideShiftSmall = Math.floor((totalWidthSmall - screenWidth) / 6);
+    currentOffset = 0;
+    
+    updateSliderPosition();
+});
+
+nextButton.addEventListener('click', moveRight);
+prevButton.addEventListener('click', moveLeft);
+
+updateSliderPosition();
+
+
