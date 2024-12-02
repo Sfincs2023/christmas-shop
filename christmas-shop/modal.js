@@ -1,5 +1,5 @@
 async function initializeModals() {
-    const jsonResponse = await fetch('../../gifts.json');
+    const jsonResponse = await fetch('../gifts.json');
     const giftItems = await jsonResponse.json();
     const cardElements = document.querySelectorAll('.card');
 
