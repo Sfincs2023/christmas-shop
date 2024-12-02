@@ -23,14 +23,43 @@
     background: none;
 }
 
-.slider_inactive-button {
+.slider_inactive-button.left {
     border: 1px solid $static-white-40;
     background-image: url(../img/arrow-left-inactive.svg);
     background-repeat: no-repeat;
     background-position: center;
+    pointer-events: none;
 }
 
-.slider__active-button {
+.slider__active-button.left {
+    border: 1px solid $static-white;
+    background-image: url(../img/arrow-left-active.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    &:hover {
+        cursor: pointer;
+        border: 1px solid $static-white;
+        background-color: $static-white;
+        background-image: url(../img/arrow-left-hover.svg);
+    }
+    @media (hover: none) {
+        &:hover {
+            border: 1px solid $static-white;
+            background-color: transparent;
+            background-image: url(../img/arrow-left-active.svg);
+        }
+    }
+}
+
+.slider_inactive-button.right {
+    border: 1px solid $static-white-40;
+    background-image: url(../img/arrow-right-inactive.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    pointer-events: none;
+}
+
+.slider__active-button.right {
     border: 1px solid $static-white;
     background-image: url(../img/arrow-right-active.svg);
     background-repeat: no-repeat;
@@ -50,3 +79,44 @@
     }
 }
 
+// .slider-up__button {
+//     display: none;
+//     width: 56px;
+//     height: 56px;
+//     border-radius: 100px;
+//     background: $static-white;
+//     border: 1px solid $primary;
+//     background-image: url(../img/arrow-up.svg);
+//     background-repeat: no-repeat;
+//     background-position: center;
+//     cursor: pointer;
+//     @media only screen and (max-width: 768px) {
+//         display: block;
+//         position: fixed;
+//         bottom: 8px;
+//         right: 8px;
+//     }
+// }
+
+.slider-up__button {
+    display: block;
+    opacity: 0;
+    visibility: hidden;
+    width: 56px;
+    height: 56px;
+    border-radius: 100px;
+    background: $static-white;
+    border: 1px solid $primary;
+    background-image: url(../img/arrow-up.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    cursor: pointer;
+    position: fixed;
+    bottom: 8px;
+    right: 8px;
+}
+
+.slider-up__button--visible {
+    opacity: 1;
+    visibility: visible;
+}
