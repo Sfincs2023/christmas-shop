@@ -113,27 +113,38 @@ timeTillNewYear();
 
 
 // Random 4 cards in best-gifts section
-function showFourRandomCards() {
-    const christmasCardsContainer = document.querySelector('.home-page');
-    const cards = christmasCardsContainer.querySelectorAll('.card');
-  
-    const cardsArray = Array.from(cards);
+const cardsImages = {
+    "For Work": "./img/gift-for-work.png",
+    "For Health": "./img/gift-for-health.png",
+    "For Harmony": "./img/gift-for-harmony.png",
+};
 
-    cards.forEach(card => card.style.display = 'none');
-  
-    const selectedCards = [];
-    while (selectedCards.length < 4) {
-        const randomIndexNumber = Math.floor(Math.random() * cardsArray.length);
-        const randomCard = cardsArray[randomIndexNumber];
-      
-        if (!selectedCards.includes(randomCard)) {
-            selectedCards.push(randomCard);
-        }
-    }
-  
-        selectedCards.forEach(card => card.style.display = 'flex');
+async function displayRandomCards() {
+    const jsonResponse = await fetch('../gifts.json');
+    const giftItems = await jsonResponse.json();
+    const giftsContainer = document.querySelector('.home-page');
+
+    const shuffledCards = giftItems.sort(() => 0.5 - Math.random());
+
+    const selectedCards = shuffledCards.slice(0, 4);
+
+    selectedCards.forEach(card => {
+        const cardElement = document.createElement('div');
+        cardElement.classList.add('card', card.category.toLowerCase().replace(' ', '-'));
+        const imageSrc = cardsImages[card.category];
+
+        cardElement.innerHTML = `
+            <div class="card__image-container">
+                <img src="${imageSrc}" alt="${card.category}" class="card__image">
+            </div>
+            <div class="card__content">
+                <h4 class="${card.category.toLowerCase().replace(' ', '-')}-color">${card.category}</h4>
+                <h3>${card.name}</h3>
+            </div>
+        `;
+
+        giftsContainer.appendChild(cardElement);
+    });
 }
 
-showFourRandomCards();
-
-
+displayRandomCards();
