@@ -34,3 +34,26 @@
     pointer-events: none;
     cursor: default;
 }
+
+.modal-menu {
+    display: block;
+    position: fixed;
+    top: 64px;
+    right: -100%;
+    width: 100%;
+    height: calc(100vh - 64px);
+    background-color: #FFFFFF;
+    z-index: 1000;
+    &.show {
+        transform: translateX(-100%);
+    }
+}
+
+.nav-modal {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}

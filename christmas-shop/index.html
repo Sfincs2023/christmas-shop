@@ -41,6 +41,22 @@
           <span class="line"></span>
           <span class="line"></span>
         </button>
+        <div class="modal-menu">
+          <ul class="nav-modal">
+            <li class="nav__item">
+              <a href="./gifts/gifts.html" class="action-large">gifts</a>
+            </li>
+            <li class="nav__item">
+              <a href="#about" class="action-large">about</a> 
+            </li>
+            <li class="nav__item">
+              <a href="#best" class="action-large">best</a>   
+            </li>
+            <li class="nav__item">
+              <a href="#contacts" class="action-large">contacts</a>
+            </li>
+          </ul>
+        </div>
       </div>
     </header>
     <!-- Section Hero-->
@@ -99,10 +115,10 @@
           </div>
         </div>
         <div class="slider__button-container">
-          <button class="slider__button slider_inactive-button">
+          <button class="slider__button left slider_inactive-button">
             <span class="icon"></span>
           </button>
-          <button class="slider__button slider__active-button">
+          <button class="slider__button right slider__active-button">
             <span class="icon"></span>
           </button>
         </div>
@@ -110,47 +126,27 @@
     </section>
     <!-- Section best gifts -->
     <section class="best-gifts" id="best">
+      <div id="modal" class="modal">
+        <div class="modal__content">
+          <div id="closeModal">
+            <img src="./img/close.svg" alt="cross">
+          </div>
+          <div id="modalImageContainer" class="card__image-container" data-image="${imageSrc}">
+            <div class="card__image" alt="${gift.category}"></div>
+          </div>
+          <div class="card__content">
+            <h4 id="modalCategory"></h4>
+            <h3 id="modalTitle"></h3>
+            <p id="modalDescription" class="paragraph"></p>
+            <h4 class="modal-card-text">Adds superpowers to:</h4>
+            <div id="modalSuperpowers"></div>
+          </div>  
+        </div>
+      </div>
       <div class="wrapper">
         <p class="caption">Best Gifts</p>
         <h2>especially for you</h2>
-        <div class="layout-4-column">
-          <div class="card">
-            <div class="card__image-container">
-              <img src="./img/gift-for-work.png" alt="gift-for-work" class="card__image">
-            </div>
-            <div class="card__content">
-              <h4 class="work-color">For work</h4>
-              <h3>Console.log Guru</h3>
-            </div>  
-          </div>
-          <div class="card">
-            <div class="card__image-container">
-              <img src="./img/gift-for-health.png" alt="gift-for-health" class="card__image">
-            </div>
-            <div class="card__content">
-              <h4 class="health-color">For health</h4>
-              <h3>Hydration Bot</h3>
-            </div>
-          </div>
-          <div class="card">
-            <div class="card__image-container">
-              <img src="./img/gift-for-work.png" alt="gift-for-work" class="card__image">
-            </div>
-            <div class="card__content">
-              <h4 class="work-color">For work</h4>
-              <h3>Merge Master</h3>
-            </div> 
-          </div>
-          <div class="card">
-            <div class="card__image-container">
-              <img src="./img/gift-for-harmony.png" alt="gift-for-harmony" class="card__image">
-            </div>
-            <div class="card__content">
-              <h4 class="harmony-color">For harmony</h4>
-              <h3>Spontaneous Coding Philosopher</h3>
-            </div>
-          </div>
-        </div>
+        <div class="layout-4-column home-page"></div>
       </div>
     </section>
     <!-- Section CTA -->
@@ -228,6 +224,9 @@
         </div>
       </div>
     </footer>
+    <script src="./index.js"></script>
+    <script src="./hamburger.js"></script>
+    <script src="./modal.js"></script>
   </div>
 </body>
 </html>
